@@ -5,13 +5,9 @@
    TYPE IBM Plex Sans KR 700 + IBM Plex Sans KR
    LAYOUT laptop: green header with title left, weekly movers right; sticky filter bar; full-width board
           phone: title, movers as a scroll row, filters, board rows as compact cards */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#14201b,#e6eee9);--mute:light-dark(#566760,#9db0a7);
---line:light-dark(#e2e8e4,#22312b);--soft:light-dark(#f2f6f3,#15211c);
---green:light-dark(#0f4a34,#0b3627);--green-ink:#ffffff;--best:light-dark(#e3f3ea,#163a2b);--best-ink:light-dark(#0b5a3a,#8fe0b6);
---up:light-dark(#d32f2f,#ff7272);--down:light-dark(#1f5fd1,#7ba7ff);--warn:#ffd84a}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#14201b;--mute:#566760;--line:#e2e8e4;--soft:#f2f6f3;--green:#0f4a34;--green-ink:#ffffff;--best:#e3f3ea;--best-ink:#0b5a3a;--up:#d32f2f;--down:#1f5fd1;--warn:#ffd84a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d1512;--ink:#e6eee9;--mute:#9db0a7;--line:#22312b;--soft:#15211c;--green:#0b3627;--best:#163a2b;--best-ink:#8fe0b6;--up:#ff7272;--down:#7ba7ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1512;--ink:#e6eee9;--mute:#9db0a7;--line:#22312b;--soft:#15211c;--green:#0b3627;--best:#163a2b;--best-ink:#8fe0b6;--up:#ff7272;--down:#7ba7ff}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}

@@ -6,7 +6,9 @@ import { CATEGORIES, REGIONS, buildItems, itemsOf, parsePrice, mask } from './li
 const KEY = process.env.KAMIS_CERT_KEY;
 const ID = process.env.KAMIS_CERT_ID;
 const OUT = new URL('../data/prices.json', import.meta.url);
-const ENDPOINT = 'http://www.kamis.or.kr/service/price/xml.do';
+// https 를 먼저 시도하고 안 되면 http 로 (KAMIS 문서는 http 로 안내)
+const ENDPOINTS = ['https://www.kamis.or.kr/service/price/xml.do', 'http://www.kamis.or.kr/service/price/xml.do'];
+let endpoint = 0;
 const TYPES = { wholesale: '02', retail: '01' };
 
 if (!KEY || !ID) {
@@ -30,15 +32,25 @@ async function call({ type, category, region, day }) {
   if (region) q.set('p_country_code', region);
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await fetch(`${ENDPOINT}?${q}`, { signal: AbortSignal.timeout(20000) });
+      let res;
+      try {
+        res = await fetch(`${ENDPOINTS[endpoint]}?${q}`, { signal: AbortSignal.timeout(20000) });
+      } catch (e) {
+        if (endpoint === 0) { endpoint = 1; res = await fetch(`${ENDPOINTS[endpoint]}?${q}`, { signal: AbortSignal.timeout(20000) }); }
+        else throw e;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const text = await res.text();
-      const json = JSON.parse(text);
-      const code = json?.data?.error_code ?? json?.error_code;
-      if (code === '900') throw new Error('인증 실패(900): 키 또는 아이디를 확인하세요');
+      const json = JSON.parse(await res.text());
+      // 결과 코드: 000 성공, 001 결과 없음, 200 잘못된 요청, 900 인증 실패
+      const code = Array.isArray(json?.data) ? json.data[0] : (json?.data?.error_code ?? json?.error_code);
+      if (code && code !== '000' && code !== '001') {
+        const err = new Error(code === '900' ? '인증 실패(900): 키 또는 아이디를 확인하세요' : `KAMIS 오류 코드 ${code}`);
+        err.fatal = true;
+        throw err;
+      }
       return json;
     } catch (e) {
-      if (attempt === 3 || String(e.message).includes('900')) throw e;
+      if (attempt === 3 || e.fatal) throw e;
       await sleep(1000 * attempt);
     }
   }
@@ -63,6 +75,7 @@ async function main() {
   console.log('조사일:', day);
 
   const responses = [];
+  const failedNational = [];
   for (const type of Object.keys(TYPES)) {
     for (const category of Object.keys(CATEGORIES)) {
       for (const region of [null, ...Object.keys(REGIONS[type])]) {
@@ -71,6 +84,8 @@ async function main() {
           responses.push({ type, category, region, json });
         } catch (e) {
           console.warn(`실패: ${type} ${category} ${region ?? '전국'} → ${mask(e.message, [KEY, ID])}`);
+          if (e.fatal) throw e;
+          if (region == null) failedNational.push(`${type} ${category}`);
         }
         await sleep(150);
       }
@@ -79,7 +94,11 @@ async function main() {
 
   const items = buildItems(responses);
   console.log('정리된 품목 수:', items.length);
-  if (items.length === 0) throw new Error('품목이 0개라 기존 데이터를 그대로 둡니다');
+  // 일부만 받아온 데이터로 기존 파일을 덮어쓰지 않도록 확인
+  if (failedNational.length) throw new Error(`전국 평균 조회 실패(${failedNational.join(', ')}) → 기존 데이터를 그대로 둡니다`);
+  for (const type of Object.keys(TYPES)) {
+    if (!items.some((i) => i.type === type)) throw new Error(`${type === 'wholesale' ? '도매' : '소매'} 품목이 0개라 기존 데이터를 그대로 둡니다`);
+  }
 
   const data = {
     isSample: false,

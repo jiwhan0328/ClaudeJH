@@ -44,7 +44,11 @@
     const t = d.generatedAt ? new Date(d.generatedAt) : null;
     const upd = t ? `${t.getMonth() + 1}월 ${t.getDate()}일 ${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')} 갱신` : '';
     $('#meta').textContent = `조사일 ${d.surveyDate || '–'} · ${upd} · ${state.type === 'wholesale' ? '도매' : '소매'} 기준`;
-    $('#sample').hidden = !d.isSample;
+    const days = d.surveyDate ? (Date.now() - new Date(d.surveyDate + 'T00:00:00+09:00')) / 86400e3 : 0;
+    const stale = !d.isSample && days > 4;
+    $('#sample').textContent = d.isSample ? '예시 데이터입니다. 실제 시세가 아니에요. KAMIS 키를 넣으면 매일 실제 가격으로 바뀝니다.'
+      : `시세가 ${Math.floor(days)}일 동안 갱신되지 않았어요. 오래된 가격일 수 있습니다.`;
+    $('#sample').hidden = !(d.isSample || stale);
     if (d.source?.name) $('#source').textContent = '출처: ' + d.source.name;
   }
 
@@ -66,7 +70,7 @@
       if (state.tab === 'produce' && it.group !== 'produce') return false;
       if (state.tab === 'animal' && it.group === 'produce') return false;
       if (q) return (it.name + it.kind + it.category).includes(q);
-      if (state.favOnly && state.fav.length) return state.fav.includes(it.name);
+      if (state.favOnly && state.fav.length) { const full = it.name + ' ' + it.kind; return state.fav.some((f) => full.includes(f)); }
       return true;
     });
   }
@@ -90,7 +94,7 @@
     return `<div class="row${open ? ' open' : ''}">
       <button class="row-main" data-id="${esc(it.id)}" aria-expanded="${open}">
         <span class="nm"><b>${esc(it.name)}</b><small>${esc([it.kind, it.rank, it.unit].filter(Boolean).join(' · '))}</small></span>
-        <span class="best"><span class="p">${won(it.best?.price)}</span><small>${esc(it.best?.region)} 최저</small></span>
+        <span class="best"><span class="p">${won(it.best?.price)}</span><small>${esc(it.best?.region)} · 가장 낮음</small></span>
         <span class="num avg">${won(it.avg)}</span>
         <span class="num c1">${chg(it.change?.week)}</span>
         <span class="num c2">${chg(it.change?.month)}</span>
@@ -126,7 +130,7 @@
     if (!state.data) { $('#board').innerHTML = '<p class="empty">시세 데이터를 불러오지 못했어요.</p>'; return; }
     const items = visibleItems();
     $('#board').innerHTML = items.length ? items.map(row).join('')
-      : `<p class="empty">${state.q ? `‘${esc(state.q)}’에 맞는 품목이 없어요. ` : ''}${state.type === 'wholesale' ? '소매로 바꾸거나 ' : ''}‘자주 쓰는 품목만’을 꺼보세요.</p>`;
+      : `<p class="empty">${state.q ? `‘${esc(state.q)}’에 맞는 품목이 없어요. ` : '보여줄 품목이 없어요. '}${[state.type === 'wholesale' ? '소매로 바꿔' : '', state.favOnly && !state.q ? '‘자주 쓰는 품목만’을 꺼' : ''].filter(Boolean).join('보거나 ')}${state.type === 'wholesale' || (state.favOnly && !state.q) ? '보세요.' : ''}</p>`;
   }
 
   $('#board').addEventListener('click', (e) => {
