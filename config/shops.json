@@ -1,0 +1,11 @@
+{
+ "_설명": "구매처 바로가기 목록. {q} 자리에 품목 이름이 들어갑니다. 가격을 가져오지 않고 검색 페이지만 엽니다.",
+ "shops": [
+  { "name": "식봄", "url": "https://www.foodspring.co.kr/search?keyword={q}" },
+  { "name": "쿠팡", "url": "https://www.coupang.com/np/search?q={q}" },
+  { "name": "네이버쇼핑", "url": "https://search.shopping.naver.com/search/all?query={q}" },
+  { "name": "트레이더스", "url": "https://emart.ssg.com/search.ssg?target=all&query={q}" },
+  { "name": "코스트코", "url": "https://www.costco.co.kr/search?text={q}" },
+  { "name": "컬리", "url": "https://www.kurly.com/search?sword={q}" }
+ ]
+}

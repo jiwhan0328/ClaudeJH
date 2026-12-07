@@ -1,0 +1,2563 @@
+{
+ "isSample": true,
+ "generatedAt": "2026-12-07T07:00:00Z",
+ "surveyDate": "2026-12-07",
+ "source": {
+  "name": "예시 데이터 (실제 시세 아님)",
+  "url": "https://www.kamis.or.kr"
+ },
+ "items": [
+  {
+   "id": "wholesale-배추-월동",
+   "name": "배추",
+   "kind": "월동",
+   "rank": "상품",
+   "unit": "10kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 11820,
+   "prev": {
+    "day": 11630,
+    "week": 10940,
+    "month": 13430,
+    "year": 11460
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 11300
+    },
+    {
+     "region": "대전",
+     "price": 11350
+    },
+    {
+     "region": "부산",
+     "price": 11540
+    },
+    {
+     "region": "서울",
+     "price": 12100
+    },
+    {
+     "region": "대구",
+     "price": 12810
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 11300
+   },
+   "change": {
+    "week": 8,
+    "month": -12
+   }
+  },
+  {
+   "id": "retail-배추-월동",
+   "name": "배추",
+   "kind": "월동",
+   "rank": "상품",
+   "unit": "1포기",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 4050,
+   "prev": {
+    "day": 3990,
+    "week": 3750,
+    "month": 4600,
+    "year": 4500
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 3660
+    },
+    {
+     "region": "인천",
+     "price": 3800
+    },
+    {
+     "region": "청주",
+     "price": 3800
+    },
+    {
+     "region": "전주",
+     "price": 3810
+    },
+    {
+     "region": "창원",
+     "price": 4060
+    },
+    {
+     "region": "부산",
+     "price": 4070
+    },
+    {
+     "region": "제주",
+     "price": 4110
+    },
+    {
+     "region": "대전",
+     "price": 4140
+    },
+    {
+     "region": "수원",
+     "price": 4180
+    },
+    {
+     "region": "서울",
+     "price": 4200
+    },
+    {
+     "region": "울산",
+     "price": 4360
+    },
+    {
+     "region": "광주",
+     "price": 4440
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 3660
+   },
+   "change": {
+    "week": 8,
+    "month": -12
+   }
+  },
+  {
+   "id": "wholesale-무-월동",
+   "name": "무",
+   "kind": "월동",
+   "rank": "상품",
+   "unit": "20kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 16550,
+   "prev": {
+    "day": 16720,
+    "week": 17420,
+    "month": 20180,
+    "year": 16670
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 15170
+    },
+    {
+     "region": "서울",
+     "price": 16340
+    },
+    {
+     "region": "대전",
+     "price": 16370
+    },
+    {
+     "region": "광주",
+     "price": 17320
+    },
+    {
+     "region": "부산",
+     "price": 17570
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 15170
+   },
+   "change": {
+    "week": -5,
+    "month": -18
+   }
+  },
+  {
+   "id": "retail-무-월동",
+   "name": "무",
+   "kind": "월동",
+   "rank": "상품",
+   "unit": "1개",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 2170,
+   "prev": {
+    "day": 2190,
+    "week": 2280,
+    "month": 2650,
+    "year": 2130
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 1950
+    },
+    {
+     "region": "인천",
+     "price": 1970
+    },
+    {
+     "region": "울산",
+     "price": 2060
+    },
+    {
+     "region": "청주",
+     "price": 2090
+    },
+    {
+     "region": "수원",
+     "price": 2140
+    },
+    {
+     "region": "전주",
+     "price": 2140
+    },
+    {
+     "region": "대구",
+     "price": 2150
+    },
+    {
+     "region": "제주",
+     "price": 2220
+    },
+    {
+     "region": "부산",
+     "price": 2260
+    },
+    {
+     "region": "광주",
+     "price": 2300
+    },
+    {
+     "region": "대전",
+     "price": 2310
+    },
+    {
+     "region": "창원",
+     "price": 2400
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 1950
+   },
+   "change": {
+    "week": -4.8,
+    "month": -18.1
+   }
+  },
+  {
+   "id": "wholesale-양파-양파",
+   "name": "양파",
+   "kind": "양파",
+   "rank": "상품",
+   "unit": "15kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 21090,
+   "prev": {
+    "day": 20960,
+    "week": 20480,
+    "month": 19350,
+    "year": 21200
+   },
+   "regions": [
+    {
+     "region": "부산",
+     "price": 19700
+    },
+    {
+     "region": "서울",
+     "price": 20490
+    },
+    {
+     "region": "광주",
+     "price": 21030
+    },
+    {
+     "region": "대전",
+     "price": 22050
+    },
+    {
+     "region": "대구",
+     "price": 22170
+    }
+   ],
+   "best": {
+    "region": "부산",
+    "price": 19700
+   },
+   "change": {
+    "week": 3,
+    "month": 9
+   }
+  },
+  {
+   "id": "retail-양파-양파",
+   "name": "양파",
+   "kind": "양파",
+   "rank": "상품",
+   "unit": "1kg",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 2470,
+   "prev": {
+    "day": 2460,
+    "week": 2400,
+    "month": 2270,
+    "year": 2400
+   },
+   "regions": [
+    {
+     "region": "청주",
+     "price": 2240
+    },
+    {
+     "region": "광주",
+     "price": 2280
+    },
+    {
+     "region": "제주",
+     "price": 2290
+    },
+    {
+     "region": "수원",
+     "price": 2330
+    },
+    {
+     "region": "인천",
+     "price": 2380
+    },
+    {
+     "region": "울산",
+     "price": 2430
+    },
+    {
+     "region": "전주",
+     "price": 2450
+    },
+    {
+     "region": "서울",
+     "price": 2620
+    },
+    {
+     "region": "부산",
+     "price": 2630
+    },
+    {
+     "region": "대구",
+     "price": 2650
+    },
+    {
+     "region": "대전",
+     "price": 2680
+    },
+    {
+     "region": "창원",
+     "price": 2700
+    }
+   ],
+   "best": {
+    "region": "청주",
+    "price": 2240
+   },
+   "change": {
+    "week": 2.9,
+    "month": 8.8
+   }
+  },
+  {
+   "id": "wholesale-대파-대파",
+   "name": "대파",
+   "kind": "대파",
+   "rank": "상품",
+   "unit": "1kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 2440,
+   "prev": {
+    "day": 2370,
+    "week": 2140,
+    "month": 2000,
+    "year": 2330
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 2310
+    },
+    {
+     "region": "부산",
+     "price": 2400
+    },
+    {
+     "region": "광주",
+     "price": 2410
+    },
+    {
+     "region": "대전",
+     "price": 2530
+    },
+    {
+     "region": "서울",
+     "price": 2550
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 2310
+   },
+   "change": {
+    "week": 14,
+    "month": 22
+   }
+  },
+  {
+   "id": "retail-대파-대파",
+   "name": "대파",
+   "kind": "대파",
+   "rank": "상품",
+   "unit": "1kg",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 3490,
+   "prev": {
+    "day": 3390,
+    "week": 3060,
+    "month": 2860,
+    "year": 4010
+   },
+   "regions": [
+    {
+     "region": "부산",
+     "price": 3130
+    },
+    {
+     "region": "수원",
+     "price": 3150
+    },
+    {
+     "region": "울산",
+     "price": 3290
+    },
+    {
+     "region": "제주",
+     "price": 3340
+    },
+    {
+     "region": "서울",
+     "price": 3420
+    },
+    {
+     "region": "청주",
+     "price": 3510
+    },
+    {
+     "region": "창원",
+     "price": 3530
+    },
+    {
+     "region": "대전",
+     "price": 3570
+    },
+    {
+     "region": "전주",
+     "price": 3610
+    },
+    {
+     "region": "대구",
+     "price": 3730
+    },
+    {
+     "region": "인천",
+     "price": 3790
+    },
+    {
+     "region": "광주",
+     "price": 3800
+    }
+   ],
+   "best": {
+    "region": "부산",
+    "price": 3130
+   },
+   "change": {
+    "week": 14.1,
+    "month": 22
+   }
+  },
+  {
+   "id": "wholesale-깐마늘-국산",
+   "name": "깐마늘",
+   "kind": "국산",
+   "rank": "상품",
+   "unit": "20kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 163900,
+   "prev": {
+    "day": 163900,
+    "week": 163900,
+    "month": 160690,
+    "year": 179910
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 145660
+    },
+    {
+     "region": "서울",
+     "price": 164010
+    },
+    {
+     "region": "대전",
+     "price": 165790
+    },
+    {
+     "region": "광주",
+     "price": 168410
+    },
+    {
+     "region": "부산",
+     "price": 175620
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 145660
+   },
+   "change": {
+    "week": 0,
+    "month": 2
+   }
+  },
+  {
+   "id": "retail-깐마늘-국산",
+   "name": "깐마늘",
+   "kind": "국산",
+   "rank": "상품",
+   "unit": "1kg",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 12250,
+   "prev": {
+    "day": 12250,
+    "week": 12250,
+    "month": 12010,
+    "year": 12820
+   },
+   "regions": [
+    {
+     "region": "전주",
+     "price": 10780
+    },
+    {
+     "region": "광주",
+     "price": 11450
+    },
+    {
+     "region": "부산",
+     "price": 11670
+    },
+    {
+     "region": "인천",
+     "price": 12030
+    },
+    {
+     "region": "수원",
+     "price": 12160
+    },
+    {
+     "region": "제주",
+     "price": 12280
+    },
+    {
+     "region": "대전",
+     "price": 12440
+    },
+    {
+     "region": "청주",
+     "price": 12550
+    },
+    {
+     "region": "창원",
+     "price": 12620
+    },
+    {
+     "region": "서울",
+     "price": 12750
+    },
+    {
+     "region": "대구",
+     "price": 12970
+    },
+    {
+     "region": "울산",
+     "price": 13260
+    }
+   ],
+   "best": {
+    "region": "전주",
+    "price": 10780
+   },
+   "change": {
+    "week": 0,
+    "month": 2
+   }
+  },
+  {
+   "id": "wholesale-감자-수미",
+   "name": "감자",
+   "kind": "수미",
+   "rank": "상품",
+   "unit": "20kg",
+   "type": "wholesale",
+   "category": "식량작물",
+   "group": "produce",
+   "avg": 38770,
+   "prev": {
+    "day": 39080,
+    "week": 40390,
+    "month": 36580,
+    "year": 33780
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 35560
+    },
+    {
+     "region": "대구",
+     "price": 37800
+    },
+    {
+     "region": "대전",
+     "price": 38090
+    },
+    {
+     "region": "서울",
+     "price": 39960
+    },
+    {
+     "region": "부산",
+     "price": 42440
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 35560
+   },
+   "change": {
+    "week": -4,
+    "month": 6
+   }
+  },
+  {
+   "id": "retail-감자-수미",
+   "name": "감자",
+   "kind": "수미",
+   "rank": "상품",
+   "unit": "100g",
+   "type": "retail",
+   "category": "식량작물",
+   "group": "produce",
+   "avg": 400,
+   "prev": {
+    "day": 400,
+    "week": 420,
+    "month": 380,
+    "year": 400
+   },
+   "regions": [
+    {
+     "region": "전주",
+     "price": 370
+    },
+    {
+     "region": "창원",
+     "price": 370
+    },
+    {
+     "region": "인천",
+     "price": 380
+    },
+    {
+     "region": "제주",
+     "price": 380
+    },
+    {
+     "region": "부산",
+     "price": 390
+    },
+    {
+     "region": "대구",
+     "price": 400
+    },
+    {
+     "region": "광주",
+     "price": 400
+    },
+    {
+     "region": "대전",
+     "price": 400
+    },
+    {
+     "region": "서울",
+     "price": 420
+    },
+    {
+     "region": "수원",
+     "price": 430
+    },
+    {
+     "region": "울산",
+     "price": 440
+    },
+    {
+     "region": "청주",
+     "price": 440
+    }
+   ],
+   "best": {
+    "region": "전주",
+    "price": 370
+   },
+   "change": {
+    "week": -4.8,
+    "month": 5.3
+   }
+  },
+  {
+   "id": "wholesale-청양고추-청양",
+   "name": "청양고추",
+   "kind": "청양",
+   "rank": "상품",
+   "unit": "10kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 72140,
+   "prev": {
+    "day": 69110,
+    "week": 59620,
+    "month": 53440,
+    "year": 77580
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 68410
+    },
+    {
+     "region": "대전",
+     "price": 70190
+    },
+    {
+     "region": "서울",
+     "price": 73700
+    },
+    {
+     "region": "대구",
+     "price": 73860
+    },
+    {
+     "region": "부산",
+     "price": 74530
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 68410
+   },
+   "change": {
+    "week": 21,
+    "month": 35
+   }
+  },
+  {
+   "id": "retail-청양고추-청양",
+   "name": "청양고추",
+   "kind": "청양",
+   "rank": "상품",
+   "unit": "100g",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 1260,
+   "prev": {
+    "day": 1210,
+    "week": 1040,
+    "month": 930,
+    "year": 1360
+   },
+   "regions": [
+    {
+     "region": "창원",
+     "price": 1160
+    },
+    {
+     "region": "서울",
+     "price": 1170
+    },
+    {
+     "region": "광주",
+     "price": 1190
+    },
+    {
+     "region": "전주",
+     "price": 1240
+    },
+    {
+     "region": "부산",
+     "price": 1250
+    },
+    {
+     "region": "울산",
+     "price": 1250
+    },
+    {
+     "region": "제주",
+     "price": 1280
+    },
+    {
+     "region": "청주",
+     "price": 1290
+    },
+    {
+     "region": "수원",
+     "price": 1300
+    },
+    {
+     "region": "대구",
+     "price": 1310
+    },
+    {
+     "region": "인천",
+     "price": 1320
+    },
+    {
+     "region": "대전",
+     "price": 1360
+    }
+   ],
+   "best": {
+    "region": "창원",
+    "price": 1160
+   },
+   "change": {
+    "week": 21.2,
+    "month": 35.5
+   }
+  },
+  {
+   "id": "wholesale-오이-가시계통",
+   "name": "오이",
+   "kind": "가시계통",
+   "rank": "상품",
+   "unit": "100개",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 59320,
+   "prev": {
+    "day": 60390,
+    "week": 65190,
+    "month": 69790,
+    "year": 63230
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 56210
+    },
+    {
+     "region": "광주",
+     "price": 58650
+    },
+    {
+     "region": "부산",
+     "price": 59540
+    },
+    {
+     "region": "서울",
+     "price": 60820
+    },
+    {
+     "region": "대전",
+     "price": 61380
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 56210
+   },
+   "change": {
+    "week": -9,
+    "month": -15
+   }
+  },
+  {
+   "id": "retail-오이-가시계통",
+   "name": "오이",
+   "kind": "가시계통",
+   "rank": "상품",
+   "unit": "10개",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 9640,
+   "prev": {
+    "day": 9810,
+    "week": 10590,
+    "month": 11340,
+    "year": 9910
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 8830
+    },
+    {
+     "region": "인천",
+     "price": 8900
+    },
+    {
+     "region": "청주",
+     "price": 9040
+    },
+    {
+     "region": "대전",
+     "price": 9070
+    },
+    {
+     "region": "전주",
+     "price": 9490
+    },
+    {
+     "region": "제주",
+     "price": 9700
+    },
+    {
+     "region": "서울",
+     "price": 9830
+    },
+    {
+     "region": "광주",
+     "price": 9830
+    },
+    {
+     "region": "울산",
+     "price": 10100
+    },
+    {
+     "region": "창원",
+     "price": 10100
+    },
+    {
+     "region": "부산",
+     "price": 10330
+    },
+    {
+     "region": "수원",
+     "price": 10430
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 8830
+   },
+   "change": {
+    "week": -9,
+    "month": -15
+   }
+  },
+  {
+   "id": "wholesale-애호박-애호박",
+   "name": "애호박",
+   "kind": "애호박",
+   "rank": "상품",
+   "unit": "20개",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 28210,
+   "prev": {
+    "day": 27590,
+    "week": 25410,
+    "month": 27130,
+    "year": 31310
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 26260
+    },
+    {
+     "region": "대전",
+     "price": 26440
+    },
+    {
+     "region": "광주",
+     "price": 28610
+    },
+    {
+     "region": "대구",
+     "price": 29150
+    },
+    {
+     "region": "부산",
+     "price": 30590
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 26260
+   },
+   "change": {
+    "week": 11,
+    "month": 4
+   }
+  },
+  {
+   "id": "retail-애호박-애호박",
+   "name": "애호박",
+   "kind": "애호박",
+   "rank": "상품",
+   "unit": "1개",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 1650,
+   "prev": {
+    "day": 1610,
+    "week": 1490,
+    "month": 1590,
+    "year": 1890
+   },
+   "regions": [
+    {
+     "region": "대전",
+     "price": 1520
+    },
+    {
+     "region": "대구",
+     "price": 1550
+    },
+    {
+     "region": "부산",
+     "price": 1560
+    },
+    {
+     "region": "창원",
+     "price": 1610
+    },
+    {
+     "region": "인천",
+     "price": 1620
+    },
+    {
+     "region": "청주",
+     "price": 1620
+    },
+    {
+     "region": "수원",
+     "price": 1630
+    },
+    {
+     "region": "울산",
+     "price": 1640
+    },
+    {
+     "region": "전주",
+     "price": 1680
+    },
+    {
+     "region": "서울",
+     "price": 1730
+    },
+    {
+     "region": "제주",
+     "price": 1770
+    },
+    {
+     "region": "광주",
+     "price": 1840
+    }
+   ],
+   "best": {
+    "region": "대전",
+    "price": 1520
+   },
+   "change": {
+    "week": 10.7,
+    "month": 3.8
+   }
+  },
+  {
+   "id": "wholesale-상추-청",
+   "name": "상추",
+   "kind": "청",
+   "rank": "상품",
+   "unit": "4kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 22320,
+   "prev": {
+    "day": 22900,
+    "week": 25660,
+    "month": 27900,
+    "year": 23160
+   },
+   "regions": [
+    {
+     "region": "대구",
+     "price": 20920
+    },
+    {
+     "region": "광주",
+     "price": 21690
+    },
+    {
+     "region": "대전",
+     "price": 22080
+    },
+    {
+     "region": "서울",
+     "price": 23410
+    },
+    {
+     "region": "부산",
+     "price": 23500
+    }
+   ],
+   "best": {
+    "region": "대구",
+    "price": 20920
+   },
+   "change": {
+    "week": -13,
+    "month": -20
+   }
+  },
+  {
+   "id": "retail-상추-청",
+   "name": "상추",
+   "kind": "청",
+   "rank": "상품",
+   "unit": "100g",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 1090,
+   "prev": {
+    "day": 1120,
+    "week": 1250,
+    "month": 1360,
+    "year": 1040
+   },
+   "regions": [
+    {
+     "region": "인천",
+     "price": 980
+    },
+    {
+     "region": "청주",
+     "price": 990
+    },
+    {
+     "region": "대구",
+     "price": 1000
+    },
+    {
+     "region": "광주",
+     "price": 1060
+    },
+    {
+     "region": "부산",
+     "price": 1080
+    },
+    {
+     "region": "제주",
+     "price": 1080
+    },
+    {
+     "region": "창원",
+     "price": 1080
+    },
+    {
+     "region": "수원",
+     "price": 1120
+    },
+    {
+     "region": "전주",
+     "price": 1120
+    },
+    {
+     "region": "대전",
+     "price": 1150
+    },
+    {
+     "region": "서울",
+     "price": 1180
+    },
+    {
+     "region": "울산",
+     "price": 1180
+    }
+   ],
+   "best": {
+    "region": "인천",
+    "price": 980
+   },
+   "change": {
+    "week": -12.8,
+    "month": -19.9
+   }
+  },
+  {
+   "id": "wholesale-당근-무세척",
+   "name": "당근",
+   "kind": "무세척",
+   "rank": "상품",
+   "unit": "20kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 31760,
+   "prev": {
+    "day": 31630,
+    "week": 31140,
+    "month": 32740,
+    "year": 29000
+   },
+   "regions": [
+    {
+     "region": "대전",
+     "price": 29710
+    },
+    {
+     "region": "광주",
+     "price": 30910
+    },
+    {
+     "region": "서울",
+     "price": 31920
+    },
+    {
+     "region": "부산",
+     "price": 32810
+    },
+    {
+     "region": "대구",
+     "price": 33460
+    }
+   ],
+   "best": {
+    "region": "대전",
+    "price": 29710
+   },
+   "change": {
+    "week": 2,
+    "month": -3
+   }
+  },
+  {
+   "id": "retail-당근-무세척",
+   "name": "당근",
+   "kind": "무세척",
+   "rank": "상품",
+   "unit": "1kg",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 3270,
+   "prev": {
+    "day": 3260,
+    "week": 3210,
+    "month": 3370,
+    "year": 3000
+   },
+   "regions": [
+    {
+     "region": "제주",
+     "price": 3000
+    },
+    {
+     "region": "창원",
+     "price": 3040
+    },
+    {
+     "region": "대전",
+     "price": 3050
+    },
+    {
+     "region": "울산",
+     "price": 3080
+    },
+    {
+     "region": "인천",
+     "price": 3190
+    },
+    {
+     "region": "전주",
+     "price": 3200
+    },
+    {
+     "region": "대구",
+     "price": 3260
+    },
+    {
+     "region": "부산",
+     "price": 3410
+    },
+    {
+     "region": "서울",
+     "price": 3450
+    },
+    {
+     "region": "광주",
+     "price": 3490
+    },
+    {
+     "region": "수원",
+     "price": 3500
+    },
+    {
+     "region": "청주",
+     "price": 3540
+    }
+   ],
+   "best": {
+    "region": "제주",
+    "price": 3000
+   },
+   "change": {
+    "week": 1.9,
+    "month": -3
+   }
+  },
+  {
+   "id": "wholesale-양배추-양배추",
+   "name": "양배추",
+   "kind": "양배추",
+   "rank": "상품",
+   "unit": "8kg",
+   "type": "wholesale",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 9980,
+   "prev": {
+    "day": 10020,
+    "week": 10180,
+    "month": 9330,
+    "year": 10070
+   },
+   "regions": [
+    {
+     "region": "부산",
+     "price": 9290
+    },
+    {
+     "region": "광주",
+     "price": 9610
+    },
+    {
+     "region": "대구",
+     "price": 9860
+    },
+    {
+     "region": "서울",
+     "price": 10550
+    },
+    {
+     "region": "대전",
+     "price": 10570
+    }
+   ],
+   "best": {
+    "region": "부산",
+    "price": 9290
+   },
+   "change": {
+    "week": -2,
+    "month": 7
+   }
+  },
+  {
+   "id": "retail-양배추-양배추",
+   "name": "양배추",
+   "kind": "양배추",
+   "rank": "상품",
+   "unit": "1포기",
+   "type": "retail",
+   "category": "채소류",
+   "group": "produce",
+   "avg": 3830,
+   "prev": {
+    "day": 3850,
+    "week": 3910,
+    "month": 3580,
+    "year": 3710
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 3520
+    },
+    {
+     "region": "부산",
+     "price": 3650
+    },
+    {
+     "region": "전주",
+     "price": 3670
+    },
+    {
+     "region": "인천",
+     "price": 3680
+    },
+    {
+     "region": "서울",
+     "price": 3800
+    },
+    {
+     "region": "울산",
+     "price": 3810
+    },
+    {
+     "region": "대구",
+     "price": 3820
+    },
+    {
+     "region": "청주",
+     "price": 3860
+    },
+    {
+     "region": "제주",
+     "price": 3870
+    },
+    {
+     "region": "창원",
+     "price": 4030
+    },
+    {
+     "region": "수원",
+     "price": 4090
+    },
+    {
+     "region": "대전",
+     "price": 4130
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 3520
+   },
+   "change": {
+    "week": -2,
+    "month": 7
+   }
+  },
+  {
+   "id": "wholesale-사과-후지",
+   "name": "사과",
+   "kind": "후지",
+   "rank": "상품",
+   "unit": "10개",
+   "type": "wholesale",
+   "category": "과일류",
+   "group": "produce",
+   "avg": 31230,
+   "prev": {
+    "day": 31170,
+    "week": 30920,
+    "month": 29740,
+    "year": 32980
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 28610
+    },
+    {
+     "region": "부산",
+     "price": 29050
+    },
+    {
+     "region": "대전",
+     "price": 30040
+    },
+    {
+     "region": "광주",
+     "price": 33210
+    },
+    {
+     "region": "대구",
+     "price": 35250
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 28610
+   },
+   "change": {
+    "week": 1,
+    "month": 5
+   }
+  },
+  {
+   "id": "retail-사과-후지",
+   "name": "사과",
+   "kind": "후지",
+   "rank": "상품",
+   "unit": "10개",
+   "type": "retail",
+   "category": "과일류",
+   "group": "produce",
+   "avg": 34350,
+   "prev": {
+    "day": 34280,
+    "week": 34010,
+    "month": 32710,
+    "year": 32750
+   },
+   "regions": [
+    {
+     "region": "제주",
+     "price": 30770
+    },
+    {
+     "region": "대구",
+     "price": 31200
+    },
+    {
+     "region": "청주",
+     "price": 31920
+    },
+    {
+     "region": "창원",
+     "price": 33240
+    },
+    {
+     "region": "부산",
+     "price": 33420
+    },
+    {
+     "region": "울산",
+     "price": 33570
+    },
+    {
+     "region": "서울",
+     "price": 35100
+    },
+    {
+     "region": "수원",
+     "price": 35240
+    },
+    {
+     "region": "광주",
+     "price": 36140
+    },
+    {
+     "region": "대전",
+     "price": 36410
+    },
+    {
+     "region": "전주",
+     "price": 37470
+    },
+    {
+     "region": "인천",
+     "price": 37670
+    }
+   ],
+   "best": {
+    "region": "제주",
+    "price": 30770
+   },
+   "change": {
+    "week": 1,
+    "month": 5
+   }
+  },
+  {
+   "id": "wholesale-레몬-수입",
+   "name": "레몬",
+   "kind": "수입",
+   "rank": "상품",
+   "unit": "10개",
+   "type": "wholesale",
+   "category": "과일류",
+   "group": "produce",
+   "avg": 8690,
+   "prev": {
+    "day": 8690,
+    "week": 8690,
+    "month": 9050,
+    "year": 8120
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 8320
+    },
+    {
+     "region": "광주",
+     "price": 8560
+    },
+    {
+     "region": "대구",
+     "price": 8680
+    },
+    {
+     "region": "부산",
+     "price": 8690
+    },
+    {
+     "region": "대전",
+     "price": 9180
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 8320
+   },
+   "change": {
+    "week": 0,
+    "month": -4
+   }
+  },
+  {
+   "id": "retail-레몬-수입",
+   "name": "레몬",
+   "kind": "수입",
+   "rank": "상품",
+   "unit": "10개",
+   "type": "retail",
+   "category": "과일류",
+   "group": "produce",
+   "avg": 10030,
+   "prev": {
+    "day": 10030,
+    "week": 10030,
+    "month": 10450,
+    "year": 9420
+   },
+   "regions": [
+    {
+     "region": "부산",
+     "price": 9310
+    },
+    {
+     "region": "광주",
+     "price": 9410
+    },
+    {
+     "region": "수원",
+     "price": 9440
+    },
+    {
+     "region": "울산",
+     "price": 9620
+    },
+    {
+     "region": "청주",
+     "price": 9690
+    },
+    {
+     "region": "대전",
+     "price": 9880
+    },
+    {
+     "region": "창원",
+     "price": 9970
+    },
+    {
+     "region": "제주",
+     "price": 10280
+    },
+    {
+     "region": "대구",
+     "price": 10390
+    },
+    {
+     "region": "서울",
+     "price": 10630
+    },
+    {
+     "region": "전주",
+     "price": 10820
+    },
+    {
+     "region": "인천",
+     "price": 10910
+    }
+   ],
+   "best": {
+    "region": "부산",
+    "price": 9310
+   },
+   "change": {
+    "week": 0,
+    "month": -4
+   }
+  },
+  {
+   "id": "wholesale-참깨-수입",
+   "name": "참깨",
+   "kind": "수입",
+   "rank": "상품",
+   "unit": "30kg",
+   "type": "wholesale",
+   "category": "특용작물",
+   "group": "produce",
+   "avg": 340700,
+   "prev": {
+    "day": 340700,
+    "week": 340700,
+    "month": 337330,
+    "year": 354890
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 318840
+    },
+    {
+     "region": "대전",
+     "price": 320850
+    },
+    {
+     "region": "서울",
+     "price": 328350
+    },
+    {
+     "region": "대구",
+     "price": 355840
+    },
+    {
+     "region": "부산",
+     "price": 379630
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 318840
+   },
+   "change": {
+    "week": 0,
+    "month": 1
+   }
+  },
+  {
+   "id": "retail-참깨-수입",
+   "name": "참깨",
+   "kind": "수입",
+   "rank": "상품",
+   "unit": "500g",
+   "type": "retail",
+   "category": "특용작물",
+   "group": "produce",
+   "avg": 9900,
+   "prev": {
+    "day": 9900,
+    "week": 9900,
+    "month": 9800,
+    "year": 10240
+   },
+   "regions": [
+    {
+     "region": "창원",
+     "price": 8970
+    },
+    {
+     "region": "청주",
+     "price": 9170
+    },
+    {
+     "region": "대전",
+     "price": 9190
+    },
+    {
+     "region": "서울",
+     "price": 9340
+    },
+    {
+     "region": "광주",
+     "price": 9400
+    },
+    {
+     "region": "전주",
+     "price": 9810
+    },
+    {
+     "region": "제주",
+     "price": 9950
+    },
+    {
+     "region": "부산",
+     "price": 10250
+    },
+    {
+     "region": "인천",
+     "price": 10390
+    },
+    {
+     "region": "수원",
+     "price": 10660
+    },
+    {
+     "region": "울산",
+     "price": 10690
+    },
+    {
+     "region": "대구",
+     "price": 11020
+    }
+   ],
+   "best": {
+    "region": "창원",
+    "price": 8970
+   },
+   "change": {
+    "week": 0,
+    "month": 1
+   }
+  },
+  {
+   "id": "retail-돼지고기-삼겹살",
+   "name": "돼지고기",
+   "kind": "삼겹살",
+   "rank": "국산냉장",
+   "unit": "100g",
+   "type": "retail",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 2690,
+   "prev": {
+    "day": 2670,
+    "week": 2610,
+    "month": 2830,
+    "year": 2630
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 2460
+    },
+    {
+     "region": "수원",
+     "price": 2460
+    },
+    {
+     "region": "울산",
+     "price": 2470
+    },
+    {
+     "region": "인천",
+     "price": 2540
+    },
+    {
+     "region": "청주",
+     "price": 2640
+    },
+    {
+     "region": "대전",
+     "price": 2650
+    },
+    {
+     "region": "창원",
+     "price": 2720
+    },
+    {
+     "region": "전주",
+     "price": 2780
+    },
+    {
+     "region": "부산",
+     "price": 2860
+    },
+    {
+     "region": "대구",
+     "price": 2860
+    },
+    {
+     "region": "광주",
+     "price": 2870
+    },
+    {
+     "region": "제주",
+     "price": 2980
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 2460
+   },
+   "change": {
+    "week": 3.1,
+    "month": -4.9
+   }
+  },
+  {
+   "id": "retail-돼지고기-앞다리",
+   "name": "돼지고기",
+   "kind": "앞다리",
+   "rank": "국산냉장",
+   "unit": "100g",
+   "type": "retail",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 1520,
+   "prev": {
+    "day": 1520,
+    "week": 1500,
+    "month": 1550,
+    "year": 1410
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 1390
+    },
+    {
+     "region": "창원",
+     "price": 1390
+    },
+    {
+     "region": "수원",
+     "price": 1400
+    },
+    {
+     "region": "광주",
+     "price": 1470
+    },
+    {
+     "region": "청주",
+     "price": 1510
+    },
+    {
+     "region": "대전",
+     "price": 1520
+    },
+    {
+     "region": "제주",
+     "price": 1520
+    },
+    {
+     "region": "인천",
+     "price": 1560
+    },
+    {
+     "region": "전주",
+     "price": 1580
+    },
+    {
+     "region": "부산",
+     "price": 1600
+    },
+    {
+     "region": "대구",
+     "price": 1610
+    },
+    {
+     "region": "울산",
+     "price": 1690
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 1390
+   },
+   "change": {
+    "week": 1.3,
+    "month": -1.9
+   }
+  },
+  {
+   "id": "retail-소고기-등심",
+   "name": "소고기",
+   "kind": "등심",
+   "rank": "한우1등급",
+   "unit": "100g",
+   "type": "retail",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 11260,
+   "prev": {
+    "day": 11310,
+    "week": 11490,
+    "month": 11980,
+    "year": 9880
+   },
+   "regions": [
+    {
+     "region": "제주",
+     "price": 10010
+    },
+    {
+     "region": "대구",
+     "price": 10090
+    },
+    {
+     "region": "울산",
+     "price": 10220
+    },
+    {
+     "region": "창원",
+     "price": 10530
+    },
+    {
+     "region": "부산",
+     "price": 10940
+    },
+    {
+     "region": "서울",
+     "price": 11370
+    },
+    {
+     "region": "대전",
+     "price": 11400
+    },
+    {
+     "region": "수원",
+     "price": 11920
+    },
+    {
+     "region": "청주",
+     "price": 12020
+    },
+    {
+     "region": "인천",
+     "price": 12140
+    },
+    {
+     "region": "전주",
+     "price": 12190
+    },
+    {
+     "region": "광주",
+     "price": 12280
+    }
+   ],
+   "best": {
+    "region": "제주",
+    "price": 10010
+   },
+   "change": {
+    "week": -2,
+    "month": -6
+   }
+  },
+  {
+   "id": "retail-닭고기-육계",
+   "name": "닭고기",
+   "kind": "육계",
+   "rank": "손질",
+   "unit": "1kg",
+   "type": "retail",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 5990,
+   "prev": {
+    "day": 5940,
+    "week": 5760,
+    "month": 5550,
+    "year": 5570
+   },
+   "regions": [
+    {
+     "region": "청주",
+     "price": 5410
+    },
+    {
+     "region": "서울",
+     "price": 5430
+    },
+    {
+     "region": "수원",
+     "price": 5660
+    },
+    {
+     "region": "인천",
+     "price": 5740
+    },
+    {
+     "region": "대전",
+     "price": 5780
+    },
+    {
+     "region": "전주",
+     "price": 5860
+    },
+    {
+     "region": "대구",
+     "price": 6020
+    },
+    {
+     "region": "창원",
+     "price": 6180
+    },
+    {
+     "region": "울산",
+     "price": 6290
+    },
+    {
+     "region": "광주",
+     "price": 6440
+    },
+    {
+     "region": "부산",
+     "price": 6520
+    },
+    {
+     "region": "제주",
+     "price": 6560
+    }
+   ],
+   "best": {
+    "region": "청주",
+    "price": 5410
+   },
+   "change": {
+    "week": 4,
+    "month": 7.9
+   }
+  },
+  {
+   "id": "wholesale-계란-특란",
+   "name": "계란",
+   "kind": "특란",
+   "rank": "일반",
+   "unit": "30구",
+   "type": "wholesale",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 5860,
+   "prev": {
+    "day": 5790,
+    "week": 5530,
+    "month": 5230,
+    "year": 5370
+   },
+   "regions": [
+    {
+     "region": "서울",
+     "price": 5350
+    },
+    {
+     "region": "대전",
+     "price": 5580
+    },
+    {
+     "region": "부산",
+     "price": 5720
+    },
+    {
+     "region": "광주",
+     "price": 6240
+    },
+    {
+     "region": "대구",
+     "price": 6430
+    }
+   ],
+   "best": {
+    "region": "서울",
+    "price": 5350
+   },
+   "change": {
+    "week": 6,
+    "month": 12
+   }
+  },
+  {
+   "id": "retail-계란-특란",
+   "name": "계란",
+   "kind": "특란",
+   "rank": "일반",
+   "unit": "30구",
+   "type": "retail",
+   "category": "축산물",
+   "group": "meat",
+   "avg": 7000,
+   "prev": {
+    "day": 6920,
+    "week": 6600,
+    "month": 6250,
+    "year": 7470
+   },
+   "regions": [
+    {
+     "region": "부산",
+     "price": 6290
+    },
+    {
+     "region": "울산",
+     "price": 6420
+    },
+    {
+     "region": "인천",
+     "price": 6490
+    },
+    {
+     "region": "수원",
+     "price": 6790
+    },
+    {
+     "region": "제주",
+     "price": 6910
+    },
+    {
+     "region": "대구",
+     "price": 7070
+    },
+    {
+     "region": "대전",
+     "price": 7120
+    },
+    {
+     "region": "광주",
+     "price": 7190
+    },
+    {
+     "region": "청주",
+     "price": 7230
+    },
+    {
+     "region": "전주",
+     "price": 7320
+    },
+    {
+     "region": "창원",
+     "price": 7550
+    },
+    {
+     "region": "서울",
+     "price": 7630
+    }
+   ],
+   "best": {
+    "region": "부산",
+    "price": 6290
+   },
+   "change": {
+    "week": 6.1,
+    "month": 12
+   }
+  },
+  {
+   "id": "retail-고등어-국산",
+   "name": "고등어",
+   "kind": "국산",
+   "rank": "염장",
+   "unit": "1마리",
+   "type": "retail",
+   "category": "수산물",
+   "group": "seafood",
+   "avg": 4350,
+   "prev": {
+    "day": 4410,
+    "week": 4680,
+    "month": 4830,
+    "year": 4130
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 3940
+    },
+    {
+     "region": "울산",
+     "price": 4000
+    },
+    {
+     "region": "인천",
+     "price": 4140
+    },
+    {
+     "region": "수원",
+     "price": 4140
+    },
+    {
+     "region": "서울",
+     "price": 4230
+    },
+    {
+     "region": "대전",
+     "price": 4390
+    },
+    {
+     "region": "전주",
+     "price": 4440
+    },
+    {
+     "region": "제주",
+     "price": 4500
+    },
+    {
+     "region": "청주",
+     "price": 4530
+    },
+    {
+     "region": "부산",
+     "price": 4540
+    },
+    {
+     "region": "대구",
+     "price": 4670
+    },
+    {
+     "region": "창원",
+     "price": 4710
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 3940
+   },
+   "change": {
+    "week": -7.1,
+    "month": -9.9
+   }
+  },
+  {
+   "id": "retail-오징어-냉동",
+   "name": "오징어",
+   "kind": "냉동",
+   "rank": "중",
+   "unit": "1마리",
+   "type": "retail",
+   "category": "수산물",
+   "group": "seafood",
+   "avg": 5840,
+   "prev": {
+    "day": 5730,
+    "week": 5360,
+    "month": 4950,
+    "year": 5510
+   },
+   "regions": [
+    {
+     "region": "청주",
+     "price": 5310
+    },
+    {
+     "region": "창원",
+     "price": 5330
+    },
+    {
+     "region": "부산",
+     "price": 5500
+    },
+    {
+     "region": "수원",
+     "price": 5560
+    },
+    {
+     "region": "인천",
+     "price": 5590
+    },
+    {
+     "region": "울산",
+     "price": 5680
+    },
+    {
+     "region": "광주",
+     "price": 5850
+    },
+    {
+     "region": "대구",
+     "price": 5900
+    },
+    {
+     "region": "서울",
+     "price": 6140
+    },
+    {
+     "region": "제주",
+     "price": 6340
+    },
+    {
+     "region": "전주",
+     "price": 6350
+    },
+    {
+     "region": "대전",
+     "price": 6550
+    }
+   ],
+   "best": {
+    "region": "청주",
+    "price": 5310
+   },
+   "change": {
+    "week": 9,
+    "month": 18
+   }
+  },
+  {
+   "id": "retail-갈치-냉동",
+   "name": "갈치",
+   "kind": "냉동",
+   "rank": "중",
+   "unit": "1마리",
+   "type": "retail",
+   "category": "수산물",
+   "group": "seafood",
+   "avg": 8950,
+   "prev": {
+    "day": 9000,
+    "week": 9230,
+    "month": 8610,
+    "year": 9000
+   },
+   "regions": [
+    {
+     "region": "울산",
+     "price": 8130
+    },
+    {
+     "region": "부산",
+     "price": 8390
+    },
+    {
+     "region": "청주",
+     "price": 8390
+    },
+    {
+     "region": "수원",
+     "price": 8600
+    },
+    {
+     "region": "서울",
+     "price": 8640
+    },
+    {
+     "region": "창원",
+     "price": 8670
+    },
+    {
+     "region": "광주",
+     "price": 9070
+    },
+    {
+     "region": "대전",
+     "price": 9160
+    },
+    {
+     "region": "인천",
+     "price": 9310
+    },
+    {
+     "region": "대구",
+     "price": 9480
+    },
+    {
+     "region": "전주",
+     "price": 9590
+    },
+    {
+     "region": "제주",
+     "price": 9990
+    }
+   ],
+   "best": {
+    "region": "울산",
+    "price": 8130
+   },
+   "change": {
+    "week": -3,
+    "month": 3.9
+   }
+  },
+  {
+   "id": "retail-흰다리새우-수입",
+   "name": "흰다리새우",
+   "kind": "수입",
+   "rank": "냉동",
+   "unit": "10마리",
+   "type": "retail",
+   "category": "수산물",
+   "group": "seafood",
+   "avg": 6580,
+   "prev": {
+    "day": 6550,
+    "week": 6450,
+    "month": 6650,
+    "year": 5880
+   },
+   "regions": [
+    {
+     "region": "광주",
+     "price": 5760
+    },
+    {
+     "region": "청주",
+     "price": 5980
+    },
+    {
+     "region": "대전",
+     "price": 6120
+    },
+    {
+     "region": "창원",
+     "price": 6350
+    },
+    {
+     "region": "서울",
+     "price": 6550
+    },
+    {
+     "region": "대구",
+     "price": 6750
+    },
+    {
+     "region": "인천",
+     "price": 6750
+    },
+    {
+     "region": "전주",
+     "price": 6870
+    },
+    {
+     "region": "제주",
+     "price": 6890
+    },
+    {
+     "region": "수원",
+     "price": 6960
+    },
+    {
+     "region": "부산",
+     "price": 6970
+    },
+    {
+     "region": "울산",
+     "price": 7020
+    }
+   ],
+   "best": {
+    "region": "광주",
+    "price": 5760
+   },
+   "change": {
+    "week": 2,
+    "month": -1.1
+   }
+  }
+ ]
+}

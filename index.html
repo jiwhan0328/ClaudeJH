@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>식자재 시세 한눈에</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="식당에서 자주 쓰는 식자재의 오늘 시장 기준가를 지역별로 비교합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h1>식자재 시세 한눈에</h1>
+        <p class="meta" id="meta">시세를 불러오는 중…</p>
+      </div>
+      <div class="movers" id="movers" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+<p class="sample" id="sample" hidden>예시 데이터입니다. 실제 시세가 아니에요. KAMIS 키를 넣으면 매일 실제 가격으로 바뀝니다.</p>
+
+<nav class="bar" aria-label="보기 설정">
+  <div class="wrap bar-in">
+    <input id="q" type="search" placeholder="품목 검색 (예: 대파, 삼겹)" autocomplete="off">
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="all" aria-selected="true">전체</button>
+      <button role="tab" data-tab="produce" aria-selected="false">채소·과일·곡물</button>
+      <button role="tab" data-tab="animal" aria-selected="false">육류·수산</button>
+      <button role="tab" data-tab="pantry" aria-selected="false">가공품·소스</button>
+    </div>
+    <div class="seg" id="type">
+      <button data-type="wholesale" aria-pressed="true">도매</button>
+      <button data-type="retail" aria-pressed="false">소매</button>
+    </div>
+    <label class="fav"><input type="checkbox" id="fav" checked> 자주 쓰는 품목만</label>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div class="board-head" aria-hidden="true">
+    <span>품목</span><span>시장 기준가</span><span>전국 평균</span><span>1주 전 대비</span><span>1달 전 대비</span><span></span>
+  </div>
+  <div id="board"></div>
+  <section id="pantry" hidden></section>
+</main>
+
+<footer class="wrap foot">
+  <p><b>시장 기준가</b>는 오늘 조사된 지역·시장 가격 중 가장 낮은 값입니다. 같은 품목·품종·등급·단위끼리만 비교해요.</p>
+  <p>조사 가격 기준이라 거래처·온라인몰의 실제 구매가, 부가세, 배송비, 최소 주문량과 다를 수 있습니다. 구매 판단은 직접 확인 후 해주세요.</p>
+  <p id="source">출처: 한국농수산식품유통공사 KAMIS 농산물유통정보</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
