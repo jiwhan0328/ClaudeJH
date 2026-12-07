@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>장보기 비교</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a buyer's comparison sheet for one restaurant
+   IDEA the paper quote sheet a buyer fills in: one item, each supplier on a row, unit price circled
+   PICTURE the comparison sheet itself, unit price bars per mall with the cheapest marked
+   COLOUR white sheet, market green band, red for the expensive gap, green for the winner
+   TYPE IBM Plex Sans KR 700 + IBM Plex Sans KR
+   LAYOUT laptop: green band with title and search; sheet left (wide), purchase log right
+          phone: title, search, mall buttons, sheet rows as cards, log below */
+:root{color-scheme:light;--bg:#fff;--ink:#14201b;--mute:#566760;--line:#e2e8e4;--soft:#f2f6f3;--green:#0f4a34;--win:#e3f3ea;--win-ink:#0b5a3a;--up:#d32f2f;--down:#1f5fd1;--warn:#ffd84a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d1512;--ink:#e6eee9;--mute:#9db0a7;--line:#22312b;--soft:#15211c;--green:#0b3627;--win:#163a2b;--win-ink:#8fe0b6;--up:#ff7272;--down:#7ba7ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1512;--ink:#e6eee9;--mute:#9db0a7;--line:#22312b;--soft:#15211c;--green:#0b3627;--win:#163a2b;--win-ink:#8fe0b6;--up:#ff7272;--down:#7ba7ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--green);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 26px);padding-bottom:22px}
+.top a{color:#cfe9dc;font-size:14px}
+h1{margin:6px 0 14px;font-size:clamp(32px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em}
+.search{display:flex;gap:8px;flex-wrap:wrap}
+#q{flex:1 1 260px;height:48px;padding:0 16px;border:0;border-radius:10px;font-size:17px;background:#fff;color:#14201b}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips button{height:36px;padding:0 12px;border:1px solid rgb(255 255 255/.3);border-radius:999px;background:rgb(255 255 255/.08);color:#fff;cursor:pointer;white-space:nowrap}
+.chips button:hover{background:rgb(255 255 255/.18)}
+.shops{display:flex;flex-wrap:wrap;gap:8px;padding-block:16px;border-bottom:1px solid var(--line)}
+.shops a{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500;white-space:nowrap}
+.shops a:hover{border-color:var(--green)}
+.shops small{color:var(--mute);font-weight:400}
+.toast{font-size:14px;color:var(--win-ink);align-self:center}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;padding-block:20px 40px}
+h2{margin:0 0 4px;font-size:20px}
+.hint{margin:0 0 14px;color:var(--mute);font-size:14px}
+.ex{display:inline-block;background:var(--warn);color:#1b1600;font-size:13px;font-weight:700;padding:1px 8px;border-radius:4px;margin-left:6px}
+.sheet{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1fr) max-content;gap:8px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:10px}
+.row.win{background:var(--win);border-color:var(--win-ink)}
+.row b{font-size:16px}
+.row input,.row select{width:100%;height:40px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.row label{display:grid;gap:2px;font-size:12px;color:var(--mute)}
+.unit{text-align:right}
+.unit strong{display:block;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.unit i{display:block;height:6px;border-radius:3px;background:var(--mute);opacity:.35;margin-top:4px;margin-left:auto}
+.row.win .unit i{background:var(--win-ink);opacity:1}
+.buy{height:40px;padding:0 12px;border:1px solid var(--ink);border-radius:8px;background:var(--ink);color:var(--bg);cursor:pointer;white-space:nowrap}
+.buy:disabled{opacity:.3;cursor:default}
+.verdict{margin-top:14px;padding:14px 16px;border-radius:10px;background:var(--soft);font-size:16px}
+.verdict b{color:var(--win-ink)}
+.tools{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.ghost{height:36px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:none;cursor:pointer;font-size:14px}
+.log{display:grid;gap:12px}
+.item{border:1px solid var(--line);border-radius:10px;padding:14px}
+.item-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.item-h b{font-size:17px}
+.spark{display:block;width:100%;height:44px;margin:8px 0}
+.item ul{margin:0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.item li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-top:1px solid var(--line)}
+.item li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.x{border:0;background:none;color:var(--mute);cursor:pointer;padding:0 4px}
+.up{color:var(--up);font-weight:700}.dn{color:var(--down);font-weight:700}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:10px;color:var(--mute);text-align:center}
+details{margin-top:24px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-weight:500}
+.set{display:grid;gap:10px;margin-top:12px}
+.set-row{display:grid;grid-template-columns:7em minmax(0,1fr) max-content;gap:8px;align-items:center}
+.set-row input{height:40px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:14px;width:100%}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+.row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"n u" "p q" "s s" "b b"}
+.row>b{grid-area:n}.row .unit{grid-area:u}.row .f-price{grid-area:p}.row .f-qty{grid-area:q}.row .f-ship{grid-area:s}.row .buy{grid-area:b}
+.set-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="index.html">← 식자재 시세판</a>
+    <h1>장보기 비교</h1>
+    <form class="search" id="form">
+      <input id="q" type="search" placeholder="살 품목 (예: 쌀 20kg, 닭정육)" autocomplete="off" enterkeyhint="search">
+    </form>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="shops" id="shops"></div>
+  <div class="grid">
+    <section>
+      <h2 id="title">가격 비교표</h2>
+      <p class="hint">예시 가격은 처음 입력하면 지워져요. 위 버튼으로 각 사이트를 열고, 마음에 드는 상품의 가격·용량·배송비를 적으면 kg당 단가로 바로 비교해요.</p>
+      <div class="sheet" id="sheet"></div>
+      <div class="verdict" id="verdict"></div>
+      <div class="tools"><button class="ghost" id="clear" type="button">이 품목 비교표 비우기</button></div>
+    </section>
+    <section>
+      <h2>내 구매 기록</h2>
+      <p class="hint">"샀어요"를 누르면 단가가 기록돼요. 품목별로 지난번보다 올랐는지 보여드려요.</p>
+      <div class="log" id="log"></div>
+    </section>
+  </div>
+  <details>
+    <summary>구매처 주소 고치기</summary>
+    <p class="note">검색 주소를 모르는 곳은 사이트만 열고 검색어를 복사해 드려요. 그 사이트에서 <b>쌀</b>을 검색한 뒤 주소창 주소를 붙여넣으면 다음부터 바로 검색돼요.</p>
+    <div class="set" id="set"></div>
+  </details>
+  <p class="note" style="padding-block:20px 40px">기록은 이 브라우저에만 저장돼요. 다른 컴퓨터에서는 보이지 않습니다. 쿠팡 파트너스 가입 후에는 쿠팡 링크가 제휴 링크로 바뀔 수 있어요.</p>
+</main>
+
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ga = (w) => { const c = String(w).charCodeAt(String(w).length - 1); return c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28 ? '이' : '가'; };
+const won = (n) => Math.round(n).toLocaleString('ko-KR') + '원';
+const DEFAULT_SHOPS = [
+  { id: 'naver', name: '네이버쇼핑', url: 'https://search.shopping.naver.com/search/all?query={q}' },
+  { id: 'coupang', name: '쿠팡', url: 'https://www.coupang.com/np/search?q={q}' },
+  { id: 'foodspring', name: '식봄', url: 'https://www.foodspring.co.kr/search?keyword={q}' },
+  { id: 'baemin', name: '배민상회', url: 'https://mart.baemin.com' },
+  { id: 'pujim', name: '푸짐', url: '' },
+];
+const PRESETS = ['쌀 20kg', '닭정육', '닭다리살', '닭가슴살', '식용유 18L', '설탕 15kg', '계란 30구', '양파 15kg'];
+const UNITS = { kg: ['kg', 1], g: ['kg', 0.001], L: ['L', 1], ml: ['L', 0.001], '개': ['개', 1] };
+
+const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
+const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+let shops = load('cmp-shops', DEFAULT_SHOPS);
+let sheets = load('cmp-sheets', null);
+let log = load('cmp-log', []);
+let item = load('cmp-item', '쌀 20kg');
+if (!sheets) {
+  sheets = { '쌀 20kg': { example: true, rows: {
+    naver: { price: 58900, qty: 20, unit: 'kg', ship: 0 }, coupang: { price: 61200, qty: 20, unit: 'kg', ship: 0 },
+    foodspring: { price: 27800, qty: 10, unit: 'kg', ship: 3000 }, baemin: { price: 57500, qty: 20, unit: 'kg', ship: 3500 } } } };
+}
+
+const sheet = () => (sheets[item] ||= { rows: {} });
+const perUnit = (r) => {
+  if (!r || !(r.price > 0) || !(r.qty > 0)) return null;
+  const [label, f] = UNITS[r.unit] || UNITS.kg;
+  return { value: (r.price + (r.ship || 0)) / (r.qty * f), label };
+};
+const shopUrl = (s) => (s.url && s.url.includes('{q}') ? s.url.replace('{q}', encodeURIComponent(item)) : s.url);
+
+function renderShops() {
+  $('#shops').innerHTML = shops.map((s) => {
+    const direct = s.url && s.url.includes('{q}');
+    if (!s.url) return `<a href="#" data-copy="${esc(s.id)}">${esc(s.name)} <small>검색어 복사 · 앱에서 검색</small></a>`;
+    return `<a href="${esc(shopUrl(s))}" target="_blank" rel="noopener" ${direct ? '' : `data-copy="${esc(s.id)}"`}>${esc(s.name)} ↗${direct ? '' : ' <small>검색어 복사됨</small>'}</a>`;
+  }).join('') + '<span class="toast" id="toast" aria-live="polite"></span>';
+}
+
+function renderSheet() {
+  const sh = sheet();
+  $('#title').innerHTML = `${esc(item)} 가격 비교표${sh.example ? '<span class="ex">예시 가격</span>' : ''}`;
+  const units = shops.map((s) => perUnit(sh.rows[s.id]));
+  const vals = units.filter(Boolean).map((u) => u.value);
+  const min = Math.min(...vals), max = Math.max(...vals);
+  $('#sheet').innerHTML = shops.map((s, i) => {
+    const r = sh.rows[s.id] || {}; const u = units[i];
+    const win = u && vals.length > 1 && u.value === min;
+    const opt = Object.keys(UNITS).map((k) => `<option ${ (r.unit || 'kg') === k ? 'selected' : ''}>${k}</option>`).join('');
+    return `<div class="row${win ? ' win' : ''}" data-id="${esc(s.id)}">
+      <b>${esc(s.name)}${win ? '<small style="display:block;font-size:13px;color:var(--win-ink)">가장 쌈</small>' : ''}</b>
+      <label class="f-price">상품 가격(원)<input inputmode="numeric" data-k="price" id="p-${esc(s.id)}" value="${r.price ?? ''}" placeholder="0"></label>
+      <label class="f-qty">용량<span style="display:flex;gap:6px"><input inputmode="decimal" data-k="qty" id="q-${esc(s.id)}" value="${r.qty ?? ''}" placeholder="20"><select data-k="unit" id="u-${esc(s.id)}" style="width:4.6em;flex:none">${opt}</select></span></label>
+      <label class="f-ship">배송비(원)<input inputmode="numeric" data-k="ship" id="s-${esc(s.id)}" value="${r.ship ?? ''}" placeholder="0"></label>
+      <div class="unit">${u ? `<strong>${won(u.value)}</strong><small style="color:var(--mute);font-size:12px">/${esc(u.label)} · 배송비 포함</small><i style="width:${(u.value / max * 100).toFixed(0)}%"></i>` : '<small style="color:var(--mute)">가격과 용량을 적으면 계산돼요</small>'}</div>
+      <button class="buy" type="button" data-buy="${esc(s.id)}" ${u ? '' : 'disabled'}>샀어요</button>
+    </div>`;
+  }).join('');
+  const filled = shops.map((s, i) => ({ s, u: units[i], r: sh.rows[s.id] })).filter((x) => x.u);
+  if (filled.length < 2) { $('#verdict').innerHTML = '두 곳 이상 적으면 어디가 얼마나 싼지 알려드려요.'; return; }
+  filled.sort((a, b) => a.u.value - b.u.value);
+  const best = filled[0], worst = filled[filled.length - 1];
+  const qtyBase = best.r.qty * (UNITS[best.r.unit] || UNITS.kg)[1];
+  const save = (worst.u.value - best.u.value) * qtyBase;
+  $('#verdict').innerHTML = best.u.value === worst.u.value ? '적은 곳들의 단가가 같아요.' :
+    `<b>${esc(best.s.name)}</b>${ga(best.s.name)} ${esc(best.u.label)}당 ${won(best.u.value)}으로 가장 싸요. ${esc(worst.s.name)}보다 ${esc(best.u.label)}당 ${won(worst.u.value - best.u.value)} 싸서, ${esc(best.r.qty + best.r.unit)} 한 번 살 때 <b>${won(save)}</b> 아껴요.`;
+}
+
+function spark(points) {
+  if (points.length < 2) return '';
+  const W = 300, H = 44, vs = points.map((p) => p.v), lo = Math.min(...vs), hi = Math.max(...vs), span = hi - lo || 1;
+  const xy = points.map((p, i) => `${(i / (points.length - 1) * (W - 8) + 4).toFixed(1)},${(H - 6 - (p.v - lo) / span * (H - 12)).toFixed(1)}`);
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${xy.join(' ')}" fill="none" stroke="var(--win-ink)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
+}
+
+function renderLog() {
+  if (!log.length) { $('#log').innerHTML = '<div class="empty">아직 기록이 없어요.<br>비교표에서 산 곳의 "샀어요"를 눌러보세요.</div>'; return; }
+  const groups = {};
+  log.forEach((e, i) => (groups[e.item] ||= []).push({ ...e, i }));
+  $('#log').innerHTML = Object.entries(groups).map(([name, es]) => {
+    es.sort((a, b) => a.date.localeCompare(b.date));
+    const last = es[es.length - 1], prev = es[es.length - 2];
+    const ch = prev ? ((last.unitPrice - prev.unitPrice) / prev.unitPrice) * 100 : null;
+    const chHtml = ch == null ? '' : ch > 0 ? `<span class="up">지난번보다 ▲${ch.toFixed(1)}%</span>` : ch < 0 ? `<span class="dn">지난번보다 ▼${Math.abs(ch).toFixed(1)}%</span>` : '<span>지난번과 같음</span>';
+    return `<div class="item"><div class="item-h"><b>${esc(name)}</b>${chHtml}</div>
+      ${spark(es.map((e) => ({ v: e.unitPrice })))}
+      <ul>${es.slice().reverse().map((e) => `<li><span>${esc(e.date)} · ${esc(e.shop)}</span><span>${won(e.unitPrice)}/${esc(e.unitLabel)} <button class="x" data-del="${e.i}" aria-label="기록 삭제">×</button></span></li>`).join('')}</ul></div>`;
+  }).join('');
+}
+
+function renderSet() {
+  $('#set').innerHTML = shops.map((s) => `<div class="set-row"><b>${esc(s.name)}</b><input id="url-${esc(s.id)}" data-url="${esc(s.id)}" value="${esc(s.url)}" placeholder="사이트에서 '쌀' 검색 후 주소 붙여넣기"><button class="ghost" type="button" data-reset="${esc(s.id)}">기본값</button></div>`).join('');
+}
+
+function render() { $('#q').value = item; renderShops(); renderSheet(); renderLog(); }
+function saveAll() { store('cmp-sheets', sheets); store('cmp-item', item); }
+
+$('#chips').innerHTML = PRESETS.map((p) => `<button type="button" data-p="${esc(p)}">${esc(p)}</button>`).join('');
+$('#chips').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { item = b.dataset.p; saveAll(); render(); } });
+$('#form').addEventListener('submit', (e) => { e.preventDefault(); const v = $('#q').value.trim(); if (v) { item = v; saveAll(); render(); } });
+$('#q').addEventListener('change', (e) => { const v = e.target.value.trim(); if (v && v !== item) { item = v; saveAll(); render(); } });
+
+$('#shops').addEventListener('click', async (e) => {
+  const a = e.target.closest('[data-copy]'); if (!a) return;
+  if (a.getAttribute('href') === '#') e.preventDefault();
+  try { await navigator.clipboard.writeText(item); $('#toast').textContent = `'${item}' 복사했어요. 검색창에 붙여넣으세요.`; }
+  catch (err) { $('#toast').textContent = `검색창에 '${item}'을 입력하세요.`; }
+});
+
+$('#sheet').addEventListener('input', (e) => {
+  const el = e.target.closest('[data-k]'); if (!el) return;
+  const id = el.closest('.row').dataset.id, sh = sheet();
+  let wiped = false;
+  if (sh.example) { delete sh.example; sh.rows = {}; wiped = true; }
+  const r = (sh.rows[id] ||= { unit: 'kg' });
+  r[el.dataset.k] = el.dataset.k === 'unit' ? el.value : (el.value === '' ? null : Number(String(el.value).replace(/[^\d.]/g, '')));
+  saveAll();
+  if (wiped) { const f = el.id; renderSheet(); const n = document.getElementById(f); if (n) { n.focus(); } return; }
+  clearTimeout(window.__t); window.__t = setTimeout(() => { const f = document.activeElement?.id; renderSheet(); if (f) { const n = document.getElementById(f); if (n) { n.focus(); const v = n.value; if (n.setSelectionRange && n.type !== 'select-one') try { n.setSelectionRange(v.length, v.length); } catch (x) {} } } }, 350);
+});
+$('#sheet').addEventListener('change', (e) => { if (e.target.matches('select')) renderSheet(); });
+$('#sheet').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-buy]'); if (!b) return;
+  const s = shops.find((x) => x.id === b.dataset.buy), r = sheet().rows[s.id], u = perUnit(r);
+  if (!u) return;
+  const d = new Date(); const date = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  log.push({ item, shop: s.name, date, price: r.price, qty: r.qty, unit: r.unit, ship: r.ship || 0, unitPrice: Math.round(u.value), unitLabel: u.label });
+  store('cmp-log', log); renderLog();
+  b.textContent = '기록됨 ✓'; setTimeout(() => { b.textContent = '샀어요'; }, 1500);
+});
+$('#log').addEventListener('click', (e) => { const b = e.target.closest('[data-del]'); if (b) { log.splice(Number(b.dataset.del), 1); store('cmp-log', log); renderLog(); } });
+$('#clear').addEventListener('click', () => { sheets[item] = { rows: {} }; saveAll(); renderSheet(); });
+
+$('#set').addEventListener('change', (e) => {
+  const el = e.target.closest('[data-url]'); if (!el) return;
+  let v = el.value.trim();
+  if (v && !v.includes('{q}')) { for (const t of [encodeURIComponent('쌀'), '쌀']) if (v.includes(t)) { v = v.split(t).join('{q}'); break; } }
+  const s = shops.find((x) => x.id === el.dataset.url); s.url = v; el.value = v;
+  store('cmp-shops', shops); renderShops();
+});
+$('#set').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-reset]'); if (!b) return;
+  const s = shops.find((x) => x.id === b.dataset.reset), d = DEFAULT_SHOPS.find((x) => x.id === b.dataset.reset);
+  s.url = d.url; store('cmp-shops', shops); renderSet(); renderShops();
+});
+
+renderSet();
+render();
+}
+</script>
+</body>
+</html>
